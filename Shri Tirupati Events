@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shri Tirupati Events | Tent & Decoration Services in Delhi NCR</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shri Tirupati Events provides premium tent house and decoration services in Sanjay Nagar, Ghaziabad and Delhi NCR. Wedding, birthday & corporate event specialists.">
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+text-align:center;
+background:#ffffff;
+}
+
+header{
+background:linear-gradient(to right,#b8860b,#d4af37);
+color:white;
+padding:50px 20px;
+}
+
+h1{margin:0;font-size:34px;}
+h2{color:#b8860b;margin-bottom:20px;}
+
+section{padding:50px 20px;}
+
+.services{
+line-height:2;
+font-size:18px;
+}
+
+button{
+padding:12px 25px;
+background:#b8860b;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#a57400;
+}
+
+.gallery img{
+width:280px;
+margin:10px;
+border-radius:8px;
+box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.contact a{
+text-decoration:none;
+}
+
+.social a{
+color:#b8860b;
+font-weight:bold;
+text-decoration:none;
+}
+
+iframe{
+width:90%;
+height:300px;
+border:0;
+border-radius:10px;
+margin-top:20px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Shri Tirupati Events</h1>
+<p>Premium Tent & Decoration Services in Delhi NCR</p>
+</header>
+
+<section>
+<h2>About Us</h2>
+<p>
+Shri Tirupati Events is a trusted tent house and decoration service provider
+in Sanjay Nagar, Ghaziabad serving all across Delhi NCR.
+We specialize in luxury wedding decor, birthday setups,
+corporate events, stage lighting and elegant floral arrangements.
+We turn your special occasions into unforgettable memories.
+</p>
+</section>
+
+<section>
+<h2>Our Services</h2>
+<div class="services">
+✔ Wedding Decoration<br>
+✔ Birthday Party Setup<br>
+✔ Engagement & Anniversary Decor<br>
+✔ Corporate Event Setup<br>
+✔ Stage & Lighting Arrangement<br>
+✔ Floral Decoration
+</div>
+</section>
+
+<section class="gallery">
+<h2>Our Gallery</h2>
+
+<!-- Replace these images with your real event photos -->
+<img src="https://via.placeholder.com/300x200" alt="Wedding Decoration">
+<img src="https://via.placeholder.com/300x200" alt="Stage Setup">
+<img src="https://via.placeholder.com/300x200" alt="Birthday Decoration">
+
+<p>(Replace these images with your real event photos for better trust)</p>
+</section>
+
+<section class="contact">
+<h2>Contact Us</h2>
+
+<p><strong>📍 Address:</strong> Sanjay Nagar, Ghaziabad, Uttar Pradesh</p>
+<p><strong>📞 Call:</strong> 9650362008</p>
+
+<a href="https://wa.me/919650362008" target="_blank">
+<button>💬 WhatsApp Us</button>
+</a>
+
+<p style="margin-top:20px;">
+<a href="https://instagram.com/shri_tirupati_events" target="_blank">
+Follow us on Instagram: @shri_tirupati_events
+</a>
+</p>
+
+<h2 style="margin-top:40px;">Our Location</h2>
+
+<iframe 
+src="https://www.google.com/maps?q=28.6956489,77.4607228&hl=es;z=16&output=embed"
+loading="lazy">
+</iframe>
+
+<p style="margin-top:20px;">
+<a href="https://www.google.com/maps/dir/?api=1&destination=28.6956489,77.4607228" target="_blank">
+<button>📍 Get Directions</button>
+</a>
+</p>
+
+<p style="margin-top:30px;">
+Service Areas: Delhi | Noida | Ghaziabad | Greater Noida | Gurgaon
+</p>
+
+</section>
+
+<footer>
+© 2026 Shri Tirupati Events | All Rights Reserved
+</footer>
+
+</body>
+</html>
